@@ -1,0 +1,19 @@
+{
+  "configurations": [
+    {
+      "name": "macOS",
+      "includePath": [
+        "${workspaceFolder}/include",
+        "${workspaceFolder}/**"
+      ],
+      "defines": [
+        "__CUDACC__"
+      ],
+      "cStandard": "c11",
+      "cppStandard": "c++17",
+      "compilerPath": "clang++",
+      "intelliSenseMode": "macos-clang-x64"
+    }
+  ],
+  "version": 4
+}
